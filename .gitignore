@@ -1,0 +1,28 @@
+# Secrets & local env
+backend/.env
+frontend/.env
+*.local
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# SQLite (local DB)
+backend/*.db
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
